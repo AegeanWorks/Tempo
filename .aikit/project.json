@@ -71,5 +71,11 @@
     "source-available",
     "aegean-license",
     "commercial-license"
-  ]
+  ],
+  "archived": true,
+  "archived_at": "2026-11-05",
+  "archive_reason": "Completed",
+  "archive_repo": "AegeanWorks/Tempo",
+  "archive_description": "[ARCHIVED] A focus timer you run on your own machine: one Python process, a browser page, no dependencies, no account and no network calls. Phases alternate focus and break, and every fourth break is a long one.",
+  "archive_origin": "projects/Tempo"
 }
